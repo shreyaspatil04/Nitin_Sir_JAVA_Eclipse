@@ -69,11 +69,7 @@ public class Main {
 	   public void setWidth(double width) {
 		   this.width = width;
 	   }
-	   
-	   
-	 
-	   
-	   
+	      
    }
    */
 
@@ -703,7 +699,7 @@ Requirements:
 •	Create at least 4 cars
 
  */
-
+/*
 public class Main{
 	public static void main(String[] args) {
 		
@@ -751,10 +747,395 @@ class Car{
 	
 	
 }
+*/
+
+
+
+/*
+ * Assignment 6 – Library Book System
+Create a Book class with:
+•	bookId
+•	title
+•	author
+•	price
+Requirements:
+•	Constructor
+•	Static variable libraryName
+•	Static variable bookCount
+•	Increment bookCount inside constructor
+•	Display total number of books created
+
+ */
+
+
+/*
+public class Main{
+	public static void main(String[] args) {
+		Book b1 = new Book(101, "Java", "James", 500);
+        Book b2 = new Book(102, "Python", "Guido", 600);
+        Book b3 = new Book(103, "C++", "Bjarne", 700);
+
+        b1.Display();
+        System.out.println();
+        
+        b2.Display();
+        System.out.println();
+        
+        b3.Display();
+
+        System.out.println("Total Books Created: " + Book.getCount());
+    }
+	}
+
+
+class  Book {
+	private static String libraryName="ABC Library";
+	private static int bookCount= 0;
+	
+	private int bookId;
+	private  String title;
+	private String author;
+	private float price;
+	
+	
+	public Book(int bookId, String title, String author, float price) {
+		super();
+		bookCount++;
+		this.bookId = bookId;
+		this.title = title;
+		this.author = author;
+		this.price = price;
+	}
+
+
+	public Book() {
+		super();
+		bookCount++;
+		System.out.println("Please enter details...");
+		
+	}
+	
+	
+	public static int getCount() {
+		return bookCount;
+	}
+	
+	
+	public void Display() {
+		System.out.println("Bookid : "+bookId);
+		System.out.println("Title : "+title);
+		System.out.println("Author : "+author);
+		System.out.println("Price : "+price);
+		System.out.println("Library Name : "+libraryName);
+		System.out.println("Book_Count "+ bookCount);
+	}
+}
+*/
 
 
 
 
+
+
+
+
+/*
+ * Assignment 7 – Hospital Patient System
+Create a Patient class with:
+•	patientId
+•	name
+•	disease
+•	age
+Requirements:
+•	Constructor
+•	Static variable hospitalName
+•	Static method to update hospital name
+•	Method to display patient details
+•	Create 5 patient objects
+
+ */
+
+/*
+public class Main{
+	
+	public static void main(String[] args) {
+		    Patient p1 = new Patient(101, "Rahul", "Fever", 25);
+	        Patient p2 = new Patient(102, "Amit", "Cold", 30);
+	        Patient p3 = new Patient(103, "Priya", "Diabetes", 35);
+
+	        p1.display();
+	        p2.display();
+	        p3.display();
+
+	       
+	        Patient.change_Name("Lilavati  Hospital");
+
+	        p1.display();
+
+	}
+}
+
+class Patient {
+	
+	private static String  hospital_Name ="Vita Hospital";
+	private int patient_Id;
+	private String name ;
+	private String disease;
+	private int age;
+	
+	
+	public Patient(int patient_Id, String name, String disease, int age) {
+		super();
+		this.patient_Id = patient_Id;
+		this.name = name;
+		this.disease = disease;
+		this.age = age;
+	}
+	
+	public static void change_Name(String s) {
+		Patient.hospital_Name = s;
+	}
+	
+	public void display() {
+		System.out.println("Patient ID   : " + patient_Id);
+        System.out.println("Name         : " + name);
+        System.out.println("Disease      : " + disease);
+        System.out.println("Age          : " + age);
+        System.out.println("Hospital     : " + hospital_Name);
+	}
+}
+
+*/
+
+
+
+
+
+/*
+ * Assignment 8 – Mobile Phone Store
+Create a MobilePhone class with:
+•	brand
+•	model
+•	price
+Requirements:
+•	Constructor
+•	Static variable storeLocation
+•	Static method to change store location
+•	Method to apply discount (reduce price by 10%)
+•	Display updated price
+
+
+ */
+
+/*
+public class Main{
+	public static void main(String[] args) {
+		 MobilePhone m1 = new MobilePhone("Samsung", "S24", 50000);
+	        MobilePhone m2 = new MobilePhone("Apple", "iPhone 15", 70000);
+
+	        System.out.println("Before Discount:");
+	        m1.display();
+	        m2.display();
+
+	       
+	        m1.apply_discount();
+	        m2.apply_discount();
+
+	        System.out.println(" After Discount:");
+	        m1.display();
+	        m2.display();
+
+	        
+	        MobilePhone.change_location("Mumbai");
+
+	        System.out.println(" After changing store location:");
+	        m1.display();
+	        m2.display();
+	}
+}
+
+class MobilePhone{
+	private static String storeLocation ;
+	private String brand ;
+	private String model;
+	private float price;
+	
+	
+	public MobilePhone(String barnd, String model, float price) {
+		super();
+		this.brand = barnd;
+		this.model = model;
+		this.price = price;
+	}
+	
+	static void change_location(String s) {
+		storeLocation = s;
+	}
+	
+	public void apply_discount() {
+		price -= (price *(10.0/100));
+	}
+	
+	 public void display() {
+	        System.out.println("Brand          : " + brand);
+	        System.out.println("Model          : " + model);
+	        System.out.println("Price          : " + price);
+	        System.out.println("Store Location : " + storeLocation);
+	        
+	    }
+	
+	
+}
+*/
+
+
+
+
+/*
+ *Assignment 9 – University Course System
+Create a Course class with:
+•	courseId
+•	courseName
+•	duration
+Requirements:
+•	Constructor
+•	Static variable universityName
+•	Static method to change university name
+•	Method to display course details
+•	Create multiple course objects
+ 
+ */
+
+/*
+public class Main {
+    public static void main(String[] args) {
+
+       
+        Course c1 = new Course(101, "Java", 6);
+        Course c2 = new Course(102, "Python", 4);
+        Course c3 = new Course(103, "Web Development", 8);
+
+        c1.display();
+        System.out.println();
+        
+        c2.display();
+        System.out.println();
+        
+        c3.display();
+        System.out.println();
+
+        Course.change_university_name("Mumbai University");
+
+        c1.display();
+        System.out.println();
+        
+        c2.display();
+        System.out.println();
+        
+        c3.display();
+        
+    }
+}
+
+class Course {
+
+    private static String universityName = "ABC University";
+
+    private int courseId;
+    private String courseName;
+    private int duration;
+
+    public Course(int courseId, String courseName, int duration) {
+        this.courseId = courseId;
+        this.courseName = courseName;
+        this.duration = duration;
+    }
+
+    public static void change_university_name(String name) {
+        universityName = name;
+    }
+
+    public void display() {
+        System.out.println("Course ID       : " + courseId);
+        System.out.println("Course Name     : " + courseName);
+        System.out.println("Duration        : " + duration + " months");
+        System.out.println("University Name : " + universityName);
+        
+    }
+}
+
+
+
+/*
+ * Assignment 10 – Electricity Bill System
+Create an ElectricityBill class with:
+•	consumerId
+•	consumerName
+•	unitsConsumed
+Requirements:
+•	Constructor
+•	Static variable costPerUnit
+•	Static method to change cost per unit
+•	Method to calculate total bill
+•	Create multiple consumers and calculate bills
+
+ */
+
+/*
+public class Main{
+	public static void main(String[] args) {
+	
+        // Create multiple consumers
+        ElectricityBill e1 = new ElectricityBill(101, "Rahul", 100);
+        ElectricityBill e2 = new ElectricityBill(102, "Amit", 200);
+        ElectricityBill e3 = new ElectricityBill(103, "Priya", 150);
+        
+        
+
+        System.out.println("Rahul Bill : " + e1.total_bill());
+        System.out.println("Amit Bill  : " + e2.total_bill());
+        System.out.println("Priya Bill : " + e3.total_bill());
+        
+        ElectricityBill.change_cost_per_unit(4.0f);
+        
+        System.out.println();
+        
+        System.out.println("Rahul Bill : " + e1.total_bill());
+        System.out.println("Amit Bill  : " + e2.total_bill());
+        System.out.println("Priya Bill : " + e3.total_bill());
+    }
+
+	}
+
+
+class ElectricityBill{
+	static float costPerUnit = 2.0f;
+	
+	private int consumerID;
+	private String consumerName;
+	private float unitsConsumed;
+	
+	
+	
+	public ElectricityBill(int consumerID, String consumerName, float unitsConsumed) {
+		super();
+		this.consumerID = consumerID;
+		this.consumerName = consumerName;
+		this.unitsConsumed = unitsConsumed;
+	}
+	
+	public static void change_cost_per_unit (float f) {
+		costPerUnit = f;
+	}
+	
+	public float total_bill () {
+		return unitsConsumed*(costPerUnit);
+	}
+	
+	
+	
+}
+*/
 
 
 
