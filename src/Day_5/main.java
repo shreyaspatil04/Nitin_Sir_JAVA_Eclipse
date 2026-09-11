@@ -159,6 +159,9 @@ public class main{
 
 */
 
+// by using base array.... 
+
+/*
 class Top1{
 	void displ() {
 		System.out.println("Top1");

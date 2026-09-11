@@ -1,0 +1,47 @@
+`finally` is **not executed first**. The `try` block executes first.
+
+ Your code:
+
+```
+try {
+    System.out.println(10 / 0);
+}
+finally {
+    System.out.println("Finally");
+}
+```
+
+ Execution happens like this:
+
+ 1. Java enters the `try` block.
+2. `10 / 0` causes an `ArithmeticException`.
+3. Because an exception occurred, Java **still executes the `finally` block**.
+4. `"Finally"` is printed.
+5. After `finally` finishes, the exception continues propagating because there is no `catch`.
+
+ So the output is:
+
+```
+Finally
+Exception in thread "main" java.lang.ArithmeticException: / by zero
+```
+
+ ### Why does `Finally` appear before the exception?
+
+ The exception happens **inside `try`**, but Java doesn't immediately terminate the program. Before leaving the `try-finally` statement because of the exception, Java guarantees that `finally` gets a chance to execute.
+
+ Think of it as:
+
+```
+try starts
+   ↓
+10 / 0 → exception!
+   ↓
+finally runs
+   ↓
+exception is propagated
+   ↓
+program terminates
+```
+
+ So **`finally` doesn't run first; it runs after the exception is thrown but before that exception is propagated outside the `try-finally` statement.**
